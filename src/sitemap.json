@@ -16,6 +16,7 @@
           { "path": "/context", "title": "'this' as context" },
           { "path": "/slots", "title": "Component slots" },
           { "path": "/component-cache", "title": "Component caching" },
+          { "path": "/toc", "title": "Table of contents" },
           { "path": "/interceptor", "title": "Intercept JSX" },
           { "path": "/shadow-dom", "title": "Web components" },
           { "path": "/testing", "title": "Unit tests" }
