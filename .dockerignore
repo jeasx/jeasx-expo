@@ -2,6 +2,7 @@
 !/public/
 !/src/
 !jeasx.config.js
+!jeasx.plugins.js
 !package-lock.json
 !package.json
 !tsconfig.json
