@@ -80,6 +80,7 @@
           { "path": "/products", "title": "Products" },
           { "path": "/pagination", "title": "Periodic table" },
           { "path": "/wizard", "title": "Flight booking" },
+          { "path": "/validation", "title": "Form validation" },
           { "path": "/mdx", "title": "Cookbook" },
           { "path": "/repositories", "title": "GitHub repos" },
           { "path": "/sqlite", "title": "SQLite CRUD" },
