@@ -1,3 +1,4 @@
+import sleep from "../@helpers/sleep";
 import Layout, { addCacheBuster } from "../Layout";
 
 /** Time span of the bars in ms, a bit longer than the slowest possible delay. */
@@ -109,6 +110,6 @@ function Done({ start }) {
 /** Simulates a slow backend call with a random delay. */
 async function query({ name }) {
   const delay = 300 + Math.floor(Math.random() * 1700);
-  await new Promise((resolve) => setTimeout(resolve, delay));
+  await sleep(delay);
   return `Result from ${name.toLowerCase()} (took ${delay} ms)`;
 }
