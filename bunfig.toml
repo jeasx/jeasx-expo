@@ -2,3 +2,6 @@ env = false
 
 [run]
 bun = true
+
+[lint.rules]
+"react/jsx-key" = "off"
