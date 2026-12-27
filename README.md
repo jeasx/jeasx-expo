@@ -36,7 +36,7 @@ Each example lives in its own folder below [`src/`](src) and is served at the ma
 - **Isomorphic apps**: the same components render on the server and in the browser, and work without JavaScript
 - **Client-side apps and games**: client-side JSX, from small tools to games
 - **Server-rendered websites and apps**: content sites, forms, pagination, databases, A/B testing, i18n
-- **Beyond HTML**: SVG, emails, PDFs, images, Server-Sent Events, WebSockets, `Response` objects, JSON APIs
+- **Beyond HTML**: SVG, emails, PDFs, music, images, Server-Sent Events, WebSockets, `Response` objects, JSON APIs
 - **Security, errors and post-processing**: sessions, cookies, CSP, captchas, rate limiting, error boundaries, HTML post-processing
 - **Hypermedia with HTMX**: classic HTMX patterns
 - **JavaScript libraries and frameworks**: React, Preact, Vue, Svelte, Lit, Alpine.js and mixed islands
