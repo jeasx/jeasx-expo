@@ -60,11 +60,11 @@ Server and browser build options, as well as Fastify plugins and body parsers (c
 
 ## Configuration
 
-| Variable        | Description                                                                                                                    |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| `PORT`          | Server port (default `3000`)                                                                                                   |
-| `COOKIE_SECRET` | Secret for signed cookies. Set it in production and keep it across restarts; otherwise a random one is created on every start. |
-| `TRUST_PROXY`   | Set to `true` behind a proxy that terminates TLS (set automatically on Vercel)                                                 |
+| Variable        | Description                                                                                                                                               |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `PORT`          | Server port (default `3000`)                                                                                                                              |
+| `COOKIE_SECRET` | Secret for signed cookies. Set it in production and keep it across restarts; otherwise a random one is created on every start.                            |
+| `TRUST_PROXY`   | Set to `true` behind a proxy in a private network which terminates TLS, or to the addresses of your proxies, e.g. `203.0.113.0/24` (not needed on Vercel) |
 
 ## Deployment
 
@@ -72,7 +72,8 @@ Server and browser build options, as well as Fastify plugins and body parsers (c
 
 ```bash
 docker build -t jeasx-expo .
-docker run -p 3000:3000 -e COOKIE_SECRET=change-me jeasx-expo
+echo "COOKIE_SECRET=$(openssl rand -hex 32)" > .env.docker.local # once, then keep the file
+docker run -p 3000:3000 --env-file .env.docker.local jeasx-expo
 ```
 
 The image includes a health check against `/health`.
