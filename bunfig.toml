@@ -4,7 +4,6 @@ env = false
 bun = true
 
 [test]
-# Skips the compiled copies which "npm test" leaves in "dist-test".
 root = "src"
 
 [lint.rules]
