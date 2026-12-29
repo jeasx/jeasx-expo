@@ -2,7 +2,7 @@ import { html } from "jsx-async-runtime";
 import hashedPath from "../@helpers/hashedPath";
 
 /** The document around the shop. The page with the race has already loaded its stylesheet. */
-export default function Document({ script = "", children }) {
+export default function Document({ script = "", children = null }) {
   return (
     <>
       {html("<!DOCTYPE html>")}
