@@ -66,7 +66,7 @@ export default function ({ request }) {
                 <textarea
                   id="code"
                   aria-label="Code"
-                  aria-describedby="keys"
+                  aria-describedby="limits keys"
                   spellcheck="false"
                   autocapitalize="off"
                   autocomplete="off"
@@ -98,6 +98,10 @@ export default function ({ request }) {
           </div>
         </div>
       </section>
+      <p id="limits" class="pl-keys">
+        <code>fetch</code> and other network requests are blocked here. Use a timer to simulate slow
+        data, like the example <a href="?example=async">Async components</a>.
+      </p>
       <p id="keys" class="pl-keys">
         <kbd>Ctrl</kbd> + <kbd>Enter</kbd> runs the code again. To leave the editor with the
         keyboard, press <kbd>Esc</kbd>, then <kbd>Tab</kbd>.
