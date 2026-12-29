@@ -31,7 +31,7 @@ The first four topics cover [jsx-async-runtime](https://github.com/jeasx/jsx-asy
 
 Each example lives in its own folder below [`src/`](src) and is served at the matching path (e.g. `src/todos` → `/todos`).
 
-- **Server-side JSX**: what JSX renders, context, slots, caching, intercepting JSX, web components, unit tests
+- **Server-side JSX**: what JSX renders, context, slots, caching, intercepting JSX, web components, unit tests, a playground
 - **Streaming**: parallel loading, streaming and out-of-order HTML, lazy loading, async iterables
 - **Isomorphic apps**: the same components render on the server and in the browser, and work without JavaScript
 - **Client-side apps and games**: client-side JSX, from small tools to games
