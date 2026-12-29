@@ -37,13 +37,15 @@ export default function ({ request }) {
       </noscript>
 
       <section class="pl-app" aria-label="Playground">
-        <nav class="pl-examples" aria-label="Examples">
-          {EXAMPLES.map(({ id, title }) => (
-            <a href={`?example=${id}`} aria-current={id === example.id ? "page" : undefined}>
-              {title}
-            </a>
-          ))}
-        </nav>
+        <div class="pl-tabs">
+          <nav class="pl-examples" aria-label="Examples">
+            {EXAMPLES.map(({ id, title }) => (
+              <a href={`?example=${id}`} aria-current={id === example.id ? "page" : undefined}>
+                {title}
+              </a>
+            ))}
+          </nav>
+        </div>
         <KeepScroll within=".pl-examples" />
 
         <div class="pl-panes">
