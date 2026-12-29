@@ -38,6 +38,7 @@
           { "path": "/micro-frontends", "title": "Micro frontends" },
           { "path": "/mandelbrot", "title": "Mandelbrot explorer" },
           { "path": "/raytracer", "title": "Live ray tracer" },
+          { "path": "/connect-four", "title": "Connect Four" },
           { "path": "/story", "title": "Streamed story" }
         ]
       },
